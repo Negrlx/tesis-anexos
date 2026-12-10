@@ -1,6 +1,6 @@
 # Anexo B · Manual de usuario
 
-[⬅ Volver al índice](../README.md) · **[Abrir el PDF](ANEXO_B_manual_de_usuario.pdf)** · 75 páginas
+[⬅ Volver al índice](../README.md) · **[Abrir el PDF](ANEXO_B_manual_de_usuario.pdf)** · 76 páginas
 
 Guía paso a paso, en lenguaje sencillo, de las pantallas, menús y botones del sistema, en el orden en que se trabaja el ciclo de procura. Está dirigido a cualquier persona de la organización, aunque nunca haya usado el sistema; solo hace falta un navegador web.
 
