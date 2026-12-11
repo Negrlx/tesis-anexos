@@ -1,6 +1,6 @@
 # Anexo A · Diccionario de datos del sistema
 
-[⬅ Volver al índice](../README.md) · **[Abrir el PDF](ANEXO_A_diccionario_de_datos.pdf)** · 82 páginas
+[⬅ Volver al índice](../README.md) · **[Abrir el PDF](ANEXO_A_diccionario_de_datos.pdf)** · 81 páginas
 
 Describe cada tabla y vista de la base de datos del sistema: tipo de dato, nulabilidad, clave y descripción de cada atributo. Se generó a partir del esquema de la base de datos y de las migraciones que lo definen.
 
